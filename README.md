@@ -66,6 +66,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
@@ -151,6 +152,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1935-maximum-number-of-words-you-can-type) |
@@ -197,6 +199,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
 | [1859-sorting-the-sentence](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1859-sorting-the-sentence) |
 | [3731-find-missing-elements](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/3731-find-missing-elements) |
 ## Prefix Sum
