@@ -56,6 +56,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1768-merge-strings-alternately](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1768-merge-strings-alternately) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -104,6 +105,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
@@ -201,6 +203,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
 | [1859-sorting-the-sentence](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1859-sorting-the-sentence) |
 | [3731-find-missing-elements](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/3731-find-missing-elements) |
@@ -217,6 +220,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1859-sorting-the-sentence) |
 ## String Matching
 |  |
@@ -238,4 +242,8 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0219-contains-duplicate-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
