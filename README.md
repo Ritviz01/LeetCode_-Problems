@@ -109,6 +109,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 | [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -129,6 +130,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1323-maximum-69-number) |
@@ -159,6 +161,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 | [0013-roman-to-integer](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0013-roman-to-integer) |
 | [0219-contains-duplicate-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
@@ -186,6 +189,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0268-missing-number) |
 | [1720-decode-xored-array](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1720-decode-xored-array) |
 ## Tree
 |  |
@@ -208,6 +212,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 | ------- |
 | [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1859-sorting-the-sentence](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1859-sorting-the-sentence) |
 | [3731-find-missing-elements](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/3731-find-missing-elements) |
@@ -253,5 +258,6 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
