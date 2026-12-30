@@ -57,6 +57,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1768-merge-strings-alternately](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1768-merge-strings-alternately) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -108,6 +109,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 | [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0219-contains-duplicate-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1720-decode-xored-array](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1720-decode-xored-array) |
@@ -157,6 +159,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 | [0013-roman-to-integer](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0013-roman-to-integer) |
 | [0219-contains-duplicate-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0804-unique-morse-code-words](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0804-unique-morse-code-words) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1935-maximum-number-of-words-you-can-type) |
@@ -205,6 +208,7 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 | ------- |
 | [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1859-sorting-the-sentence](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/1859-sorting-the-sentence) |
 | [3731-find-missing-elements](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/3731-find-missing-elements) |
 ## Prefix Sum
@@ -246,4 +250,8 @@ If this repository helps you in your LeetCode journey, consider giving it a star
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0075-sort-colors) |
+## Binary Search
+|  |
+| ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Ritviz01/LeetCode_-Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
